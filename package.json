@@ -10,10 +10,10 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@dbos-inc/dbos-sdk": "^4.5.13",
+    "@dbos-inc/dbos-sdk": "^4.19.8",
     "@dbos-inc/otel": "^4.5.13",
     "@vercel/functions": "^3.3.4",
-    "next": "^16.0.10",
+    "next": "^16.2.6",
     "react": "^19.2.3",
     "react-dom": "^19.2.3"
   },
